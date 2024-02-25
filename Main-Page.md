@@ -1,4 +1,4 @@
-$${\color{green}Section-A}$$ 
+$${\color{green}SECTION-A}$$ 
 ### Description: 
 The Address Book Application is designed to manage a collection of contacts through various operations such as loading, adding, removing, finding, listing, and quitting. It consists of several classes, each serving a specific purpose. The system relies on a menu-driven approach to interact with users and execute their desired operations.
 
@@ -58,6 +58,6 @@ Purpose:
 
 
 
-$${\color{green}Section-B}$$ 
+$${\color{green}SECTION-B}$$ 
 ### JavaDoc URL: 
 file:///Users/chrisreyes/Desktop/AddressEntry.html
