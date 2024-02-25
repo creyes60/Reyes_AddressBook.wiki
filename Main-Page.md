@@ -61,3 +61,7 @@ Purpose:
 $${\color{green}SECTION-B}$$ 
 ### JavaDoc URL: 
 file:///Users/chrisreyes/Desktop/AddressEntry.html
+
+
+$${\color{green}SECTION-C}$$ 
+![uml](https://github.com/creyes60/Reyes_AddressBook/assets/142647746/0e01e3d7-7f69-4d5e-bd46-c7a176c9f529)
