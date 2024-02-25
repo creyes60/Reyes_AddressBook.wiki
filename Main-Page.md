@@ -64,4 +64,7 @@ file:///Users/chrisreyes/Desktop/AddressEntry.html
 
 
 $${\color{green}SECTION-C}$$ 
-![uml](https://github.com/creyes60/Reyes_AddressBook/assets/142647746/0e01e3d7-7f69-4d5e-bd46-c7a176c9f529)
+### UML Class Diagram
+
+![uml](https://github.com/creyes60/Reyes_AddressBook/assets/142647746/cfcb2da6-1071-4f04-b4bc-33b7844b2e2b)
+
