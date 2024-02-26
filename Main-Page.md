@@ -60,7 +60,7 @@ Purpose:
 
 $${\color{green}SECTION-B}$$ 
 ### JavaDoc URL: 
-file:///Users/chrisreyes/Desktop/AddressEntry.html
+https://creyes60.github.io/gh-pages/
 
 
 $${\color{green}SECTION-C}$$ 
