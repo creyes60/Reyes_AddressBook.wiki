@@ -68,3 +68,25 @@ $${\color{green}SECTION-C}$$
 
 ![uml](https://github.com/creyes60/Reyes_AddressBook/assets/142647746/cfcb2da6-1071-4f04-b4bc-33b7844b2e2b)
 
+
+$${\color{green}SECTION-D}$$ 
+### Work Instance 1: Incomplete was not able to fully implement
+
+<img width="1000" alt="ss" src="https://github.com/creyes60/Reyes_AddressBook/assets/142647746/be0cde5e-9646-4eb2-a111-da3f210b8a02">
+
+
+### Work Instance 2: 
+<img width="1000" alt="ss2" src="https://github.com/creyes60/Reyes_AddressBook/assets/142647746/07707a98-e174-4761-a7f1-cb3df3c7d78f">
+
+<img width="1000" alt="ss3" src="https://github.com/creyes60/Reyes_AddressBook/assets/142647746/af0c41dd-a686-46ec-93ee-f51acf339f1c">
+
+
+### Work Instance 3:
+
+
+<img width="1001" alt="ss4" src="https://github.com/creyes60/Reyes_AddressBook/assets/142647746/d550bc1b-6085-4892-8a61-5327fe823de2">
+
+
+### Work Instance 4:
+<img width="1016" alt="ss5" src="https://github.com/creyes60/Reyes_AddressBook/assets/142647746/bf9a59ff-aee5-4258-9b20-2f26f693afa3">
+
